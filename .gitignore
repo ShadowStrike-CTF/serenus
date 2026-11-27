@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Secrets and keys
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local-only instruction files
+CLAUDE.local.md
+
+# Internal working document. Never commit.
+TEMPLATE_GUIDE.md
